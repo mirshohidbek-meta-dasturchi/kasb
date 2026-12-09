@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KasbTanla — o'zingizga mos kasbni toping, kasblarni o'rganing va shaxsiy reja tuzing.">
+<title>KasbTanla — Kelajagingizni tanlang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><a class="brand" href="#"><span class="brand-mark">K</span> kasb<span>tanla</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+<nav id="nav"><a href="#kasblar">Kasblar</a><a href="#yonalishlar">Yo‘nalishlar</a><a href="#test">Kasb testi</a><a href="#haqida">Biz haqimizda</a></nav>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Tun yoki kun rejimini almashtirish" title="Tun/kун rejimi">🌙 <span>Rejim</span></button><a class="nav-cta" href="#kasblar">Kasb tanlash <span>↗</span></a></header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="dot"></span> KELAJAK SIZNING QO‘LINGIZDA</div><h1>Orzuingizdagi kasbni <em>bugun</em> toping.</h1><p>50 dan ortiq kasbni o‘rganing, o‘zingizga mos yo‘nalishni aniqlang va maqsadingiz sari aniq reja bilan boring.</p>
+<div class="hero-actions"><a class="primary-btn" href="#kasblar">Kasblarni ko‘rish <span>→</span></a><a class="text-btn" href="#test">Kasb testini boshlash ↗</a></div>
+<div class="hero-stats"><div><b>50+</b><small>Kasb yo‘nalishi</small></div><div><b>8</b><small>Asosiy soha</small></div><div><b>100%</b><small>Bepul foydalanish</small></div></div></div>
+<div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-center"><div class="spark">✦</div><div class="big-K">K</div><b>O‘z yo‘lingni top!</b><small>Bilim • Qiziqish • Kelajak</small></div><div class="float-card fc-one">💻 <span>Dasturchi</span></div><div class="float-card fc-two">🩺 <span>Shifokor</span></div><div class="float-card fc-three">🎨 <span>Dizayner</span></div><div class="float-card fc-four">🚀 <span>Kelajak</span></div></div></section>
+<section class="trust-strip"><span>✦ O‘zingizni kashf eting</span><span>✦ Qiziqishingizni rivojlantiring</span><span>✦ Kelajagingizni rejalashtiring</span></section>
+<section class="section" id="kasblar"><div class="section-head"><div><div class="eyebrow">IMKONIYATLAR OLAMI</div><h2>O‘zingizga mos <em>kasbni</em> tanlang</h2><p>Kasblarni qidiring, yo‘nalish bo‘yicha saralang va batafsil ma’lumot oling.</p></div><div class="count-pill"><b id="resultCount">50</b> ta kasb</div></div>
+<div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Kasb nomini qidiring..."></label><select id="categoryFilter" aria-label="Yo‘nalishni tanlang"><option value="all">Barcha yo‘nalishlar</option></select><select id="sortFilter" aria-label="Saralash"><option value="az">A–Z bo‘yicha</option><option value="za">Z–A bo‘yicha</option></select></div>
+<div class="category-chips" id="categoryChips"></div><div class="career-grid" id="careerGrid"></div><div class="empty-state" id="emptyState" hidden>Bu so‘rov bo‘yicha kasb topilmadi. Boshqa nom bilan qidirib ko‘ring.</div></section>
+<section class="feature-section" id="yonalishlar"><div class="section-head"><div><div class="eyebrow">KASB TANLASHDA YORDAM</div><h2>To‘g‘ri tanlov — <em>katta qadam</em></h2><p>Kasb tanlash faqat nom tanlash emas. O‘zingizni sinab ko‘ring va reja tuzing.</p></div></div><div class="feature-grid">
+<article class="feature-card"><div class="feature-icon">🧭</div><h3>Yo‘nalishni aniqlang</h3><p>Qiziqishlaringizga mos sohalarni ko‘rib chiqing va sizga yoqqan kasblarni belgilang.</p></article>
+<article class="feature-card"><div class="feature-icon">🛠️</div><h3>Kerakli ko‘nikmalar</h3><p>Har bir kasb uchun zarur bilim, ko‘nikma va kundalik vazifalar bilan tanishing.</p></article>
+<article class="feature-card"><div class="feature-icon">📌</div><h3>Shaxsiy reja tuzing</h3><p>Tanlagan kasbingiz bo‘yicha maqsadlaringizni yozib, bajarilgan ishlarni belgilang.</p></article></div></section>
+<section class="quiz-section" id="test"><div class="quiz-copy"><div class="eyebrow">KICHIK QADAM, KATTA KASHFIYOT</div><h2>Qaysi yo‘nalish sizga <em>yaqin?</em></h2><p>Quyidagi savollarga javob bering. Test javoblaringizga mos kelishi mumkin bo‘lgan kasblarni tavsiya qiladi.</p><div class="quiz-note">✦ Bu test yo‘l-yo‘riq beradi, yakuniy kasb tanlovi esa sizning qiziqishlaringiz va tajribangizga bog‘liq.</div></div>
+<div class="quiz-box"><div class="quiz-progress"><span id="quizStep">1 / 3</span><div><i id="quizBar"></i></div></div><h3 id="questionText">Sizga qaysi faoliyat ko‘proq yoqadi?</h3><div id="answers" class="answers"></div><button id="nextQuestion" class="primary-btn" disabled>Keyingi <span>→</span></button><div id="quizResult" class="quiz-result" hidden></div><button id="restartQuiz" class="text-btn restart" hidden>Testni qayta boshlash ↻</button></div></section>
+<section class="about-section" id="haqida"><div><div class="eyebrow">KASBTANLA HAQIDA</div><h2>Kelajakni tanlashda <em>yolg‘iz emassiz.</em></h2></div><p>KasbTanla — turli kasblar haqida sodda va tushunarli ma’lumot beruvchi yo‘lko‘rsatkich. Bu yerda kasblarning vazifalari, kerakli ko‘nikmalari, asboblari va o‘rganish yo‘llari bilan tanishishingiz mumkin.</p></section>
+</main><footer><a class="brand" href="#"><span class="brand-mark">K</span> kasb<span>tanla</span></a><p>O‘z yo‘lingizni toping. Har bir katta kelajak kichik qadamdan boshlanadi.</p><small>© 2026 KasbTanla. Barcha huquqlar himoyalangan.</small></footer>
+<div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Yopish">×</button><div id="modalContent"></div></section></div>
+<script src="script.js"></script></body></html>
